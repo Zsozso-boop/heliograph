@@ -1,0 +1,19 @@
+{
+  "name": "Heliograph · 3D Sun, Shadow & Weather",
+  "short_name": "Heliograph",
+  "description": "Explore any place in 3D and simulate sunlight, terrain and building shadows and weather for any date and time.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "fullscreen"],
+  "orientation": "any",
+  "background_color": "#070a11",
+  "theme_color": "#070a11",
+  "categories": ["navigation", "photo", "weather", "utilities"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
